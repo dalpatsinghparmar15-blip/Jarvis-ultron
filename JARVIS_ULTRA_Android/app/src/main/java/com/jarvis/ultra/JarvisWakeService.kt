@@ -37,5 +37,3 @@ class JarvisWakeService : Service() {
 
     override fun onBind(intent: Intent?): IBinder? = null
 }
-0
-
